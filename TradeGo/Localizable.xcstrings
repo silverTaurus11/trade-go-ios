@@ -1,0 +1,118 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "%.2f%%" : {
+
+    },
+    "%.4f" : {
+
+    },
+    "empty_watchlist_subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your watchlist is empty. Add your favorite coins to keep track of them here."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Daftar pantauanmu masih kosong. Tambahkan koin favorit untuk memantau pergerakannya di sini."
+          }
+        }
+      }
+    },
+    "empty_watchlist_title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No assets yet"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Belum ada aset"
+          }
+        }
+      }
+    },
+    "Error" : {
+
+    },
+    "Error: %@" : {
+
+    },
+    "Loading historical data..." : {
+
+    },
+    "No historical data available." : {
+
+    },
+    "Price" : {
+
+    },
+    "tab_all" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "All Coins"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Semua Koin"
+          }
+        }
+      }
+    },
+    "tab_watchlist" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Watchlist"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Daftar Pantauan"
+          }
+        }
+      }
+    },
+    "Time" : {
+
+    },
+    "Trage Go" : {
+
+    },
+    "watchlist_title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Watchlist"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Daftar Pantauan"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}
