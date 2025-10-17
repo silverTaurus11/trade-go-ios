@@ -1,7 +1,7 @@
-# 💰 CryptoSwift — Real-Time Cryptocurrency Tracker (iOS)
+# 💰 TradeGo — Real-Time Cryptocurrency Tracker (iOS)
 
 A modern iOS application built with **SwiftUI**, **Clean Architecture**, and **CoinCap API v3**.  
-CryptoSwift displays live cryptocurrency prices, historical charts, and supports a personalized **watchlist** — all powered by REST and WebSocket updates in real-time.
+TradeGo displays live cryptocurrency prices, historical charts, and supports a personalized **watchlist** — all powered by REST and WebSocket updates in real-time.
 
 ---
 
